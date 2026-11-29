@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "Timothy Peach",
-        "Appeared",
-        "than seventy",
-        "Fellows",
-        "Gardens: Fellows",
-        "The",
         "are locat",
         "Umbilical",
         "The umbilical",
@@ -99,12 +93,15 @@
         "Atari 2600",
         "Love",
         "(2022 film):",
-        "was directe"
+        "was directe",
+        "Doug",
+        "Robert Douglas",
+        "American",
+        "professional baseball",
+        "Played",
+        "League Baseball"
     ],
     "edges": [
-        "Thomas --[wentworth,]--> 1st Baron",
-        "Cemetery --[boys:]--> Cemetery Boys",
-        "Victor --[ciocâltea:]--> Victor Ciocâltea",
         "Was --[awarded]--> the International",
         "Middle --[shabelle:]--> Middle Shabelle",
         "Azra --[(album):]--> Azra the",
@@ -251,6 +248,9 @@
         "Video --[chess:]--> Video Chess",
         "For --[the]--> Atari 2600",
         "Love --[you]--> (2022 film):",
-        "The --[film]--> was directe"
+        "The --[film]--> was directe",
+        "Doug --[flynn:]--> Robert Douglas",
+        "American --[former]--> professional baseball",
+        "Played --[major]--> League Baseball"
     ]
 }
