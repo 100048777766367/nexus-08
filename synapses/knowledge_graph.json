@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "are locat",
-        "Umbilical",
-        "The umbilical",
-        "extends into",
         "Resistiré",
         "series): Resistiré",
         "This",
@@ -99,11 +95,13 @@
         "American",
         "professional baseball",
         "Played",
-        "League Baseball"
+        "League Baseball",
+        "Jean-jacques",
+        "Jean-Jacques Lafon",
+        "Remains",
+        "for his"
     ],
     "edges": [
-        "Was --[awarded]--> the International",
-        "Middle --[shabelle:]--> Middle Shabelle",
         "Azra --[(album):]--> Azra the",
         "Agathe, --[manitoba:]--> Ste",
         "Agathe --[primarily]--> francophone community",
@@ -251,6 +249,8 @@
         "The --[film]--> was directe",
         "Doug --[flynn:]--> Robert Douglas",
         "American --[former]--> professional baseball",
-        "Played --[major]--> League Baseball"
+        "Played --[major]--> League Baseball",
+        "Jean-jacques --[lafon:]--> Jean-Jacques Lafon",
+        "Remains --[known]--> for his"
     ]
 }
