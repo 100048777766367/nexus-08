@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Resistiré",
-        "series): Resistiré",
         "This",
         "features gorgeous",
         "Dr1",
@@ -99,10 +97,11 @@
         "Jean-jacques",
         "Jean-Jacques Lafon",
         "Remains",
-        "for his"
+        "for his",
+        "Gucci",
+        "Radric Delantic"
     ],
     "edges": [
-        "Azra --[(album):]--> Azra the",
         "Agathe, --[manitoba:]--> Ste",
         "Agathe --[primarily]--> francophone community",
         "Zohar --[fresco:]--> Zohar Fresco",
@@ -251,6 +250,7 @@
         "American --[former]--> professional baseball",
         "Played --[major]--> League Baseball",
         "Jean-jacques --[lafon:]--> Jean-Jacques Lafon",
-        "Remains --[known]--> for his"
+        "Remains --[known]--> for his",
+        "Gucci --[mane:]--> Radric Delantic"
     ]
 }
