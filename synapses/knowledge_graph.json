@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Dr1",
-        "DR1 solitary",
         "Uss",
         "(AM-27): USS",
         "Concrete",
@@ -99,10 +97,11 @@
         "Gucci",
         "Radric Delantic",
         "Yantar",
-        "Yantar Shipyard"
+        "Yantar Shipyard",
+        "Montmerrei:",
+        "commune the"
     ],
     "edges": [
-        "Agathe --[primarily]--> francophone community",
         "Zohar --[fresco:]--> Zohar Fresco",
         "Known --[for]--> his personal",
         "Bobby --[powell]--> (politician): Bobby",
@@ -251,6 +250,7 @@
         "Jean-jacques --[lafon:]--> Jean-Jacques Lafon",
         "Remains --[known]--> for his",
         "Gucci --[mane:]--> Radric Delantic",
-        "Yantar --[shipyard:]--> Yantar Shipyard"
+        "Yantar --[shipyard:]--> Yantar Shipyard",
+        "Montmerrei: --[montmerrei]--> commune the"
     ]
 }
