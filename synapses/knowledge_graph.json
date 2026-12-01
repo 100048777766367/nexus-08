@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "This",
-        "features gorgeous",
         "Dr1",
         "DR1 solitary",
         "Uss",
@@ -99,10 +97,11 @@
         "Remains",
         "for his",
         "Gucci",
-        "Radric Delantic"
+        "Radric Delantic",
+        "Yantar",
+        "Yantar Shipyard"
     ],
     "edges": [
-        "Agathe, --[manitoba:]--> Ste",
         "Agathe --[primarily]--> francophone community",
         "Zohar --[fresco:]--> Zohar Fresco",
         "Known --[for]--> his personal",
@@ -251,6 +250,7 @@
         "Played --[major]--> League Baseball",
         "Jean-jacques --[lafon:]--> Jean-Jacques Lafon",
         "Remains --[known]--> for his",
-        "Gucci --[mane:]--> Radric Delantic"
+        "Gucci --[mane:]--> Radric Delantic",
+        "Yantar --[shipyard:]--> Yantar Shipyard"
     ]
 }
