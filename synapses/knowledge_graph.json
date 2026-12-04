@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Concrete",
-        "concrete finisher",
-        "Christoffer",
-        "Christoffer Lisson",
         "Capucine",
         "Capucine Anav",
         "She",
@@ -99,11 +95,13 @@
         "Montmerrei:",
         "commune the",
         "Veiled",
-        "Veiled the"
+        "Veiled the",
+        "Tayaramma",
+        "Tayaramma Bangarayya",
+        "The",
+        "sta"
     ],
     "edges": [
-        "Known --[for]--> his personal",
-        "Bobby --[powell]--> (politician): Bobby",
         "Robertson --[library:]--> The Robertson",
         "Cora --[lynn:]--> Cora Lynn",
         "Ahmad --[khatami]--> (professor): Ahmad",
@@ -251,6 +249,8 @@
         "Gucci --[mane:]--> Radric Delantic",
         "Yantar --[shipyard:]--> Yantar Shipyard",
         "Montmerrei: --[montmerrei]--> commune the",
-        "Veiled --[(album):]--> Veiled the"
+        "Veiled --[(album):]--> Veiled the",
+        "Tayaramma --[bangarayya:]--> Tayaramma Bangarayya",
+        "The --[film]--> sta"
     ]
 }
