@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Capucine",
-        "Capucine Anav",
-        "She",
-        "columnist the",
         "Daniil",
         "Daniil Lukich",
         "Statue",
@@ -99,11 +95,13 @@
         "Tayaramma",
         "Tayaramma Bangarayya",
         "The",
-        "sta"
+        "sta",
+        "Protactinium(v)",
+        "Protactinium(V) oxide",
+        "When",
+        "with hydrogen,"
     ],
     "edges": [
-        "Robertson --[library:]--> The Robertson",
-        "Cora --[lynn:]--> Cora Lynn",
         "Ahmad --[khatami]--> (professor): Ahmad",
         "Pita --[ahki:]--> Pita Jordan",
         "Born --[new]--> Zealan",
@@ -251,6 +249,8 @@
         "Montmerrei: --[montmerrei]--> commune the",
         "Veiled --[(album):]--> Veiled the",
         "Tayaramma --[bangarayya:]--> Tayaramma Bangarayya",
-        "The --[film]--> sta"
+        "The --[film]--> sta",
+        "Protactinium(v) --[oxide:]--> Protactinium(V) oxide",
+        "When --[reduced]--> with hydrogen,"
     ]
 }
