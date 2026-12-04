@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Daniil",
-        "Daniil Lukich",
-        "Statue",
-        "Rolleston: The",
         "Pete",
         "Jose Maria",
         "Dean",
@@ -99,11 +95,13 @@
         "Protactinium(v)",
         "Protactinium(V) oxide",
         "When",
-        "with hydrogen,"
+        "with hydrogen,",
+        "Marysol",
+        "Marysol Castro",
+        "She",
+        "address announcer"
     ],
     "edges": [
-        "Ahmad --[khatami]--> (professor): Ahmad",
-        "Pita --[ahki:]--> Pita Jordan",
         "Born --[new]--> Zealan",
         "Erbéviller-sur-amezule: --[erbéviller-sur-amezule]--> commune the",
         "Sarraméa: --[sarraméa]--> landlocked commune",
@@ -251,6 +249,8 @@
         "Tayaramma --[bangarayya:]--> Tayaramma Bangarayya",
         "The --[film]--> sta",
         "Protactinium(v) --[oxide:]--> Protactinium(V) oxide",
-        "When --[reduced]--> with hydrogen,"
+        "When --[reduced]--> with hydrogen,",
+        "Marysol --[castro:]--> Marysol Castro",
+        "She --[public]--> address announcer"
     ]
 }
