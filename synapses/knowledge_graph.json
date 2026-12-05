@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Pete",
-        "Jose Maria",
         "Dean",
         "Dean Neu",
         "Former",
@@ -99,10 +97,11 @@
         "Marysol",
         "Marysol Castro",
         "She",
-        "address announcer"
+        "address announcer",
+        "Roger",
+        "Roger Bellon"
     ],
     "edges": [
-        "Born --[new]--> Zealan",
         "Erbéviller-sur-amezule: --[erbéviller-sur-amezule]--> commune the",
         "Sarraméa: --[sarraméa]--> landlocked commune",
         "Chartered --[institute]--> Public Finance",
@@ -251,6 +250,7 @@
         "Protactinium(v) --[oxide:]--> Protactinium(V) oxide",
         "When --[reduced]--> with hydrogen,",
         "Marysol --[castro:]--> Marysol Castro",
-        "She --[public]--> address announcer"
+        "She --[public]--> address announcer",
+        "Roger --[bellon:]--> Roger Bellon"
     ]
 }
