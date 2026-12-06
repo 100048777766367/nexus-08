@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Dean",
-        "Dean Neu",
         "Former",
         "Critical Perspectives",
         "Shaurya",
@@ -99,10 +97,11 @@
         "She",
         "address announcer",
         "Roger",
-        "Roger Bellon"
+        "Roger Bellon",
+        "Henry",
+        "Henry John"
     ],
     "edges": [
-        "Erbéviller-sur-amezule: --[erbéviller-sur-amezule]--> commune the",
         "Sarraméa: --[sarraméa]--> landlocked commune",
         "Chartered --[institute]--> Public Finance",
         "Makoti, --[north]--> Dakota: Makoti",
@@ -251,6 +250,7 @@
         "When --[reduced]--> with hydrogen,",
         "Marysol --[castro:]--> Marysol Castro",
         "She --[public]--> address announcer",
-        "Roger --[bellon:]--> Roger Bellon"
+        "Roger --[bellon:]--> Roger Bellon",
+        "Henry --[hyde:]--> Henry John"
     ]
 }
