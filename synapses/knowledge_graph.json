@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Shaurya",
-        "Shaurya Smarak",
         "Hulusi",
         "Hulusi Akar",
         "Previously",
@@ -99,10 +97,11 @@
         "Henry",
         "Henry John",
         "Holy",
-        "Episcopal Academy:"
+        "Episcopal Academy:",
+        "Marinus",
+        "der Goes"
     ],
     "edges": [
-        "Chartered --[institute]--> Public Finance",
         "Makoti, --[north]--> Dakota: Makoti",
         "The --[population]--> was 148",
         "Pontia --[edusa:]--> Pontia edusa,",
@@ -251,6 +250,7 @@
         "She --[public]--> address announcer",
         "Roger --[bellon:]--> Roger Bellon",
         "Henry --[hyde:]--> Henry John",
-        "Holy --[trinity]--> Episcopal Academy:"
+        "Holy --[trinity]--> Episcopal Academy:",
+        "Marinus --[van]--> der Goes"
     ]
 }
