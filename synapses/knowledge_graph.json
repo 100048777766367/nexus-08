@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Former",
-        "Critical Perspectives",
         "Shaurya",
         "Shaurya Smarak",
         "Hulusi",
@@ -99,10 +97,11 @@
         "Roger",
         "Roger Bellon",
         "Henry",
-        "Henry John"
+        "Henry John",
+        "Holy",
+        "Episcopal Academy:"
     ],
     "edges": [
-        "Sarraméa: --[sarraméa]--> landlocked commune",
         "Chartered --[institute]--> Public Finance",
         "Makoti, --[north]--> Dakota: Makoti",
         "The --[population]--> was 148",
@@ -251,6 +250,7 @@
         "Marysol --[castro:]--> Marysol Castro",
         "She --[public]--> address announcer",
         "Roger --[bellon:]--> Roger Bellon",
-        "Henry --[hyde:]--> Henry John"
+        "Henry --[hyde:]--> Henry John",
+        "Holy --[trinity]--> Episcopal Academy:"
     ]
 }
