@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hulusi",
-        "Hulusi Akar",
         "Previously",
         "the 29th",
         "2014–15",
@@ -99,10 +97,11 @@
         "Holy",
         "Episcopal Academy:",
         "Marinus",
-        "der Goes"
+        "der Goes",
+        "December",
+        "Orthodox liturgics):"
     ],
     "edges": [
-        "Makoti, --[north]--> Dakota: Makoti",
         "The --[population]--> was 148",
         "Pontia --[edusa:]--> Pontia edusa,",
         "2008 --[pacific]--> Life Open:",
@@ -251,6 +250,7 @@
         "Roger --[bellon:]--> Roger Bellon",
         "Henry --[hyde:]--> Henry John",
         "Holy --[trinity]--> Episcopal Academy:",
-        "Marinus --[van]--> der Goes"
+        "Marinus --[van]--> der Goes",
+        "December --[(eastern]--> Orthodox liturgics):"
     ]
 }
