@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "State Cowgirls",
-        "Alice",
         "(peace activist):",
         "Antonio",
         "Antonio Mucci",
@@ -99,10 +97,11 @@
         "Orthodox liturgics):",
         "211",
         "The SNCAC",
-        "was large"
+        "was large",
+        "Interview",
+        "Interview Music"
     ],
     "edges": [
-        "2008 --[pacific]--> Life Open:",
         "Was --[the]--> 35th edition",
         "Mikhail --[svetlov]--> (bass): Mikhail",
         "Pinacolborane: --[pinacolborane]--> the borane",
@@ -251,6 +250,7 @@
         "Marinus --[van]--> der Goes",
         "December --[(eastern]--> Orthodox liturgics):",
         "211 --[cormoran:]--> The SNCAC",
-        "211 --[cormoran]--> was large"
+        "211 --[cormoran]--> was large",
+        "Interview --[music:]--> Interview Music"
     ]
 }
