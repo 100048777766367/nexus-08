@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Previously",
-        "the 29th",
-        "2014–15",
         "State Cowgirls",
         "Alice",
         "(peace activist):",
@@ -99,11 +96,12 @@
         "Marinus",
         "der Goes",
         "December",
-        "Orthodox liturgics):"
+        "Orthodox liturgics):",
+        "211",
+        "The SNCAC",
+        "was large"
     ],
     "edges": [
-        "The --[population]--> was 148",
-        "Pontia --[edusa:]--> Pontia edusa,",
         "2008 --[pacific]--> Life Open:",
         "Was --[the]--> 35th edition",
         "Mikhail --[svetlov]--> (bass): Mikhail",
@@ -251,6 +249,8 @@
         "Henry --[hyde:]--> Henry John",
         "Holy --[trinity]--> Episcopal Academy:",
         "Marinus --[van]--> der Goes",
-        "December --[(eastern]--> Orthodox liturgics):"
+        "December --[(eastern]--> Orthodox liturgics):",
+        "211 --[cormoran:]--> The SNCAC",
+        "211 --[cormoran]--> was large"
     ]
 }
