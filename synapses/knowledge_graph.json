@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Hatuqay:",
-        "Hatuqay are",
-        "Equiniti:",
-        "Group Limited",
         "primary office",
         "Kgim-fm:",
         "radio station",
@@ -99,11 +95,13 @@
         "Interview Music",
         "About",
         "About the",
-        "was released"
+        "was released",
+        "Sri",
+        "Yuddham: Sri",
+        "Raju",
+        "directed"
     ],
     "edges": [
-        "Pinacolborane: --[pinacolborane]--> the borane",
-        "Often --[pinacolborane]--> abbreviated HBpin",
         "Yu-gi-oh! --[rush!!:]--> Yu-Gi-Oh! Rush!!",
         "Wood --[scraper]--> block: wood",
         "Ferdinand --[leffler:]--> Ferdinand Leffler",
@@ -251,6 +249,8 @@
         "211 --[cormoran]--> was large",
         "Interview --[music:]--> Interview Music",
         "About --[(album):]--> About the",
-        "The --[album]--> was released"
+        "The --[album]--> was released",
+        "Sri --[krishnanjaneya]--> Yuddham: Sri",
+        "Raju --[and]--> directed"
     ]
 }
