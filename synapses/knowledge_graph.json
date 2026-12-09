@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "(peace activist):",
-        "Antonio",
-        "Antonio Mucci",
         "Hatuqay:",
         "Hatuqay are",
         "Equiniti:",
@@ -99,11 +96,12 @@
         "The SNCAC",
         "was large",
         "Interview",
-        "Interview Music"
+        "Interview Music",
+        "About",
+        "About the",
+        "was released"
     ],
     "edges": [
-        "Was --[the]--> 35th edition",
-        "Mikhail --[svetlov]--> (bass): Mikhail",
         "Pinacolborane: --[pinacolborane]--> the borane",
         "Often --[pinacolborane]--> abbreviated HBpin",
         "Yu-gi-oh! --[rush!!:]--> Yu-Gi-Oh! Rush!!",
@@ -251,6 +249,8 @@
         "December --[(eastern]--> Orthodox liturgics):",
         "211 --[cormoran:]--> The SNCAC",
         "211 --[cormoran]--> was large",
-        "Interview --[music:]--> Interview Music"
+        "Interview --[music:]--> Interview Music",
+        "About --[(album):]--> About the",
+        "The --[album]--> was released"
     ]
 }
