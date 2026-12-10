@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "primary office",
-        "Kgim-fm:",
         "radio station",
         "owned Prairie",
         "Katrin",
@@ -99,10 +97,11 @@
         "Sri",
         "Yuddham: Sri",
         "Raju",
-        "directed"
+        "directed",
+        "Anarchists",
+        "1868–1903: Anarchists"
     ],
     "edges": [
-        "Yu-gi-oh! --[rush!!:]--> Yu-Gi-Oh! Rush!!",
         "Wood --[scraper]--> block: wood",
         "Ferdinand --[leffler:]--> Ferdinand Leffler",
         "The --[founder]--> Flera landscape",
@@ -251,6 +250,7 @@
         "About --[(album):]--> About the",
         "The --[album]--> was released",
         "Sri --[krishnanjaneya]--> Yuddham: Sri",
-        "Raju --[and]--> directed"
+        "Raju --[and]--> directed",
+        "Anarchists --[andalusia,]--> 1868–1903: Anarchists"
     ]
 }
