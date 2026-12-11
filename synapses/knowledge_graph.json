@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "radio station",
-        "owned Prairie",
-        "Katrin",
         "Katrin Lompscher",
         "Paolo",
         "Paolo Emanuele",
@@ -99,11 +96,12 @@
         "Raju",
         "directed",
         "Anarchists",
-        "1868–1903: Anarchists"
+        "1868–1903: Anarchists",
+        "Marino,",
+        "Marino settlement",
+        "Marino 3,533"
     ],
     "edges": [
-        "Wood --[scraper]--> block: wood",
-        "Ferdinand --[leffler:]--> Ferdinand Leffler",
         "The --[founder]--> Flera landscape",
         "Bieganowo --[palace:]--> Bieganowo Palace",
         "Buckingham --[palace]--> Garden: Buckingham",
@@ -251,6 +249,8 @@
         "The --[album]--> was released",
         "Sri --[krishnanjaneya]--> Yuddham: Sri",
         "Raju --[and]--> directed",
-        "Anarchists --[andalusia,]--> 1868–1903: Anarchists"
+        "Anarchists --[andalusia,]--> 1868–1903: Anarchists",
+        "Marino, --[ilinden:]--> Marino settlement",
+        "The --[population]--> Marino 3,533"
     ]
 }
