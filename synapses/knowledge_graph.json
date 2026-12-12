@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Paolo Emanuele",
-        "From",
         "office the",
         "2017",
         "Presidency the",
@@ -99,10 +97,11 @@
         "Marino settlement",
         "Marino 3,533",
         "Givat",
-        "Givat Oranim"
+        "Givat Oranim",
+        "Dendrobium",
+        "Dendrobium fleckeri,"
     ],
     "edges": [
-        "Bieganowo --[palace:]--> Bieganowo Palace",
         "Buckingham --[palace]--> Garden: Buckingham",
         "Now --[can]--> Played: Now",
         "Sparrmannia --[flava:]--> Sparrmannia flava",
@@ -251,6 +250,7 @@
         "Anarchists --[andalusia,]--> 1868–1903: Anarchists",
         "Marino, --[ilinden:]--> Marino settlement",
         "The --[population]--> Marino 3,533",
-        "Givat --[oranim:]--> Givat Oranim"
+        "Givat --[oranim:]--> Givat Oranim",
+        "Dendrobium --[fleckeri:]--> Dendrobium fleckeri,"
     ]
 }
