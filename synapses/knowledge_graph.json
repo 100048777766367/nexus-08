@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Katrin Lompscher",
-        "Paolo",
         "Paolo Emanuele",
         "From",
         "office the",
@@ -99,10 +97,11 @@
         "1868–1903: Anarchists",
         "Marino,",
         "Marino settlement",
-        "Marino 3,533"
+        "Marino 3,533",
+        "Givat",
+        "Givat Oranim"
     ],
     "edges": [
-        "The --[founder]--> Flera landscape",
         "Bieganowo --[palace:]--> Bieganowo Palace",
         "Buckingham --[palace]--> Garden: Buckingham",
         "Now --[can]--> Played: Now",
@@ -251,6 +250,7 @@
         "Raju --[and]--> directed",
         "Anarchists --[andalusia,]--> 1868–1903: Anarchists",
         "Marino, --[ilinden:]--> Marino settlement",
-        "The --[population]--> Marino 3,533"
+        "The --[population]--> Marino 3,533",
+        "Givat --[oranim:]--> Givat Oranim"
     ]
 }
