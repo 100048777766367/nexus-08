@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "office the",
-        "2017",
-        "Presidency the",
-        "was the",
         "First",
         "Missionary Baptist",
         "New",
@@ -99,10 +95,13 @@
         "Givat",
         "Givat Oranim",
         "Dendrobium",
-        "Dendrobium fleckeri,"
+        "Dendrobium fleckeri,",
+        "Var's",
+        "constituency: The",
+        "Like",
+        "other 576"
     ],
     "edges": [
-        "Buckingham --[palace]--> Garden: Buckingham",
         "Now --[can]--> Played: Now",
         "Sparrmannia --[flava:]--> Sparrmannia flava",
         "Found --[namibia,]--> South Africa,",
@@ -251,6 +250,7 @@
         "Marino, --[ilinden:]--> Marino settlement",
         "The --[population]--> Marino 3,533",
         "Givat --[oranim:]--> Givat Oranim",
-        "Dendrobium --[fleckeri:]--> Dendrobium fleckeri,"
+        "Dendrobium --[fleckeri:]--> Dendrobium fleckeri,",
+        "Var's --[8th]--> constituency: The"
     ]
 }
