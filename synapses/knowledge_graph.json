@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Trust Building:",
-        "Chinese",
         "New Manual:",
         "Glan-münchweiler:",
         "Ortsgemeinde municipality",
@@ -99,10 +97,11 @@
         "other 576",
         "Two",
         "Make Forest:",
-        "finding trov"
+        "finding trov",
+        "Sms",
+        "(1887): SMS"
     ],
     "edges": [
-        "Found --[namibia,]--> South Africa,",
         "Wise --[022−−0211]--> brown dwarf",
         "Its --[individual]--> components have",
         "Alema --[alema:]--> Alema Alema,",
@@ -251,6 +250,7 @@
         "Dendrobium --[fleckeri:]--> Dendrobium fleckeri,",
         "Var's --[8th]--> constituency: The",
         "Two --[trees]--> Make Forest:",
-        "She --[describes]--> finding trov"
+        "She --[describes]--> finding trov",
+        "Sms --[eber]--> (1887): SMS"
     ]
 }
