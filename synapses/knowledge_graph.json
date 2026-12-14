@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "First",
-        "Missionary Baptist",
-        "New",
         "Trust Building:",
         "Chinese",
         "New Manual:",
@@ -99,11 +96,12 @@
         "Var's",
         "constituency: The",
         "Like",
-        "other 576"
+        "other 576",
+        "Two",
+        "Make Forest:",
+        "finding trov"
     ],
     "edges": [
-        "Now --[can]--> Played: Now",
-        "Sparrmannia --[flava:]--> Sparrmannia flava",
         "Found --[namibia,]--> South Africa,",
         "Wise --[022−−0211]--> brown dwarf",
         "Its --[individual]--> components have",
@@ -251,6 +249,8 @@
         "The --[population]--> Marino 3,533",
         "Givat --[oranim:]--> Givat Oranim",
         "Dendrobium --[fleckeri:]--> Dendrobium fleckeri,",
-        "Var's --[8th]--> constituency: The"
+        "Var's --[8th]--> constituency: The",
+        "Two --[trees]--> Make Forest:",
+        "She --[describes]--> finding trov"
     ]
 }
