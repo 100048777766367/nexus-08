@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Giao Điểm",
-        "Darya",
         "Darya Andriyivna",
         "Seaweed",
         "The seaweed",
@@ -99,10 +97,11 @@
         "Peter",
         "Peter Birmann",
         "After",
-        "much the"
+        "much the",
+        "Boots",
+        "Hearts Music"
     ],
     "edges": [
-        "Alema, --[afghani]--> politician",
         "She --[served]--> deputy minister",
         "Merridun: --[merridun]--> historic home",
         "Was --[built]--> about 1855,",
@@ -251,6 +250,7 @@
         "Sms --[eber]--> (1887): SMS",
         "Youn's --[stay:]--> Youn's Stay",
         "Peter --[birmann:]--> Peter Birmann",
-        "After --[spending]--> much the"
+        "After --[spending]--> much the",
+        "Boots --[and]--> Hearts Music"
     ]
 }
