@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Ortsgemeinde municipality",
-        "Elisabeth",
-        "Bryan album):",
-        "Nexus-08:",
         "Giao Điểm",
         "Darya",
         "Darya Andriyivna",
@@ -99,11 +95,13 @@
         "Sms",
         "(1887): SMS",
         "Youn's",
-        "Youn's Stay"
+        "Youn's Stay",
+        "Peter",
+        "Peter Birmann",
+        "After",
+        "much the"
     ],
     "edges": [
-        "Its --[individual]--> components have",
-        "Alema --[alema:]--> Alema Alema,",
         "Alema, --[afghani]--> politician",
         "She --[served]--> deputy minister",
         "Merridun: --[merridun]--> historic home",
@@ -251,6 +249,8 @@
         "Two --[trees]--> Make Forest:",
         "She --[describes]--> finding trov",
         "Sms --[eber]--> (1887): SMS",
-        "Youn's --[stay:]--> Youn's Stay"
+        "Youn's --[stay:]--> Youn's Stay",
+        "Peter --[birmann:]--> Peter Birmann",
+        "After --[spending]--> much the"
     ]
 }
