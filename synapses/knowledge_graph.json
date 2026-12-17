@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Darya Andriyivna",
-        "Seaweed",
         "The seaweed",
         "Shenkeng",
         "Shenkeng District",
@@ -99,10 +97,11 @@
         "After",
         "much the",
         "Boots",
-        "Hearts Music"
+        "Hearts Music",
+        "Jon",
+        "Jon Walmsley"
     ],
     "edges": [
-        "She --[served]--> deputy minister",
         "Merridun: --[merridun]--> historic home",
         "Was --[built]--> about 1855,",
         "Electric --[chair:]--> electric chair",
@@ -251,6 +250,7 @@
         "Youn's --[stay:]--> Youn's Stay",
         "Peter --[birmann:]--> Peter Birmann",
         "After --[spending]--> much the",
-        "Boots --[and]--> Hearts Music"
+        "Boots --[and]--> Hearts Music",
+        "Jon --[walmsley:]--> Jon Walmsley"
     ]
 }
