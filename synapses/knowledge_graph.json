@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The seaweed",
-        "Shenkeng",
         "Shenkeng District",
         "Formerly",
         "and mining",
@@ -99,10 +97,11 @@
         "Boots",
         "Hearts Music",
         "Jon",
-        "Jon Walmsley"
+        "Jon Walmsley",
+        "Helena",
+        "Helena Markson"
     ],
     "edges": [
-        "Merridun: --[merridun]--> historic home",
         "Was --[built]--> about 1855,",
         "Electric --[chair:]--> electric chair",
         "The --[condemned]--> prisoner strapped",
@@ -251,6 +250,7 @@
         "Peter --[birmann:]--> Peter Birmann",
         "After --[spending]--> much the",
         "Boots --[and]--> Hearts Music",
-        "Jon --[walmsley:]--> Jon Walmsley"
+        "Jon --[walmsley:]--> Jon Walmsley",
+        "Helena --[markson:]--> Helena Markson"
     ]
 }
