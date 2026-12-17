@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Shenkeng District",
-        "Formerly",
         "and mining",
         "Greg",
         "Gregory Michael",
@@ -99,11 +97,11 @@
         "Jon",
         "Jon Walmsley",
         "Helena",
-        "Helena Markson"
+        "Helena Markson",
+        "(novel): the",
+        "follows English"
     ],
     "edges": [
-        "Was --[built]--> about 1855,",
-        "Electric --[chair:]--> electric chair",
         "The --[condemned]--> prisoner strapped",
         "Harmony --[(fyütch]--> and Aura",
         "2010 --[wta]--> Tour: The",
@@ -251,6 +249,8 @@
         "After --[spending]--> much the",
         "Boots --[and]--> Hearts Music",
         "Jon --[walmsley:]--> Jon Walmsley",
-        "Helena --[markson:]--> Helena Markson"
+        "Helena --[markson:]--> Helena Markson",
+        "The --[cut]--> (novel): the",
+        "The --[plot]--> follows English"
     ]
 }
