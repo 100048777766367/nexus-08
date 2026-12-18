@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "and mining",
-        "Greg",
-        "Gregory Michael",
         "Lake",
         "Lake Allatoona",
         "Army",
@@ -99,11 +96,12 @@
         "Helena",
         "Helena Markson",
         "(novel): the",
-        "follows English"
+        "follows English",
+        "Connie",
+        "Now: Connie",
+        "was"
     ],
     "edges": [
-        "The --[condemned]--> prisoner strapped",
-        "Harmony --[(fyütch]--> and Aura",
         "2010 --[wta]--> Tour: The",
         "Pietro --[gussalli]--> Beretta: Pietro",
         "Dupont --[building:]--> The Alfred",
@@ -251,6 +249,8 @@
         "Jon --[walmsley:]--> Jon Walmsley",
         "Helena --[markson:]--> Helena Markson",
         "The --[cut]--> (novel): the",
-        "The --[plot]--> follows English"
+        "The --[plot]--> follows English",
+        "Connie --[smith]--> Now: Connie",
+        "The --[album]--> was"
     ]
 }
