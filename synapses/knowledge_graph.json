@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Army",
-        "Engineers reservoir",
         "Toshizō:",
         "masculine Japanese",
         "Video",
@@ -99,10 +97,11 @@
         "Now: Connie",
         "was",
         "Burkina",
-        "the 2015"
+        "the 2015",
+        "Ramdane",
+        "Ramdane Djamel"
     ],
     "edges": [
-        "Pietro --[gussalli]--> Beretta: Pietro",
         "Dupont --[building:]--> The Alfred",
         "Dupont --[building]--> historic building",
         "Located --[169]--> East Flagler",
@@ -251,6 +250,7 @@
         "The --[plot]--> follows English",
         "Connie --[smith]--> Now: Connie",
         "The --[album]--> was",
-        "Burkina --[faso]--> the 2015"
+        "Burkina --[faso]--> the 2015",
+        "Ramdane --[djamel:]--> Ramdane Djamel"
     ]
 }
