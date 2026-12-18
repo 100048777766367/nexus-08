@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lake",
-        "Lake Allatoona",
         "Army",
         "Engineers reservoir",
         "Toshizō:",
@@ -99,10 +97,11 @@
         "follows English",
         "Connie",
         "Now: Connie",
-        "was"
+        "was",
+        "Burkina",
+        "the 2015"
     ],
     "edges": [
-        "2010 --[wta]--> Tour: The",
         "Pietro --[gussalli]--> Beretta: Pietro",
         "Dupont --[building:]--> The Alfred",
         "Dupont --[building]--> historic building",
@@ -251,6 +250,7 @@
         "The --[cut]--> (novel): the",
         "The --[plot]--> follows English",
         "Connie --[smith]--> Now: Connie",
-        "The --[album]--> was"
+        "The --[album]--> was",
+        "Burkina --[faso]--> the 2015"
     ]
 }
