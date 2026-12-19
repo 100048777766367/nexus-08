@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Video Chess",
-        "For",
-        "Atari 2600",
-        "Love",
         "(2022 film):",
         "was directe",
         "Doug",
@@ -99,11 +95,13 @@
         "Ramdane Djamel",
         "Orc",
         "Orc Stain",
-        "seven issues"
+        "seven issues",
+        "Balder",
+        "coaster): Balder",
+        "Opened",
+        "and was"
     ],
     "edges": [
-        "Located --[169]--> East Flagler",
-        "Westhausen, --[hildburghausen:]--> Westhausen municipality",
         "Chunkz: --[amin]--> Mohamed, better",
         "Canterbury --[cathedral:]--> Canterbury Cathedral",
         "Southbury --[railway]--> station: Southbury",
@@ -251,6 +249,8 @@
         "Burkina --[faso]--> the 2015",
         "Ramdane --[djamel:]--> Ramdane Djamel",
         "Orc --[stain:]--> Orc Stain",
-        "The --[first]--> seven issues"
+        "The --[first]--> seven issues",
+        "Balder --[(roller]--> coaster): Balder",
+        "Opened --[2003]--> and was"
     ]
 }
