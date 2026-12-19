@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "(2022 film):",
-        "was directe",
         "Doug",
         "Robert Douglas",
         "American",
@@ -99,10 +97,11 @@
         "Balder",
         "coaster): Balder",
         "Opened",
-        "and was"
+        "and was",
+        "Central",
+        "Torah: The"
     ],
     "edges": [
-        "Chunkz: --[amin]--> Mohamed, better",
         "Canterbury --[cathedral:]--> Canterbury Cathedral",
         "Southbury --[railway]--> station: Southbury",
         "True: --[frederick]--> William True",
@@ -251,6 +250,7 @@
         "Orc --[stain:]--> Orc Stain",
         "The --[first]--> seven issues",
         "Balder --[(roller]--> coaster): Balder",
-        "Opened --[2003]--> and was"
+        "Opened --[2003]--> and was",
+        "Central --[talmud]--> Torah: The"
     ]
 }
