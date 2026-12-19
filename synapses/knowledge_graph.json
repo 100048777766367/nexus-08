@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Toshizō:",
-        "masculine Japanese",
-        "Video",
         "Video Chess",
         "For",
         "Atari 2600",
@@ -99,11 +96,12 @@
         "Burkina",
         "the 2015",
         "Ramdane",
-        "Ramdane Djamel"
+        "Ramdane Djamel",
+        "Orc",
+        "Orc Stain",
+        "seven issues"
     ],
     "edges": [
-        "Dupont --[building:]--> The Alfred",
-        "Dupont --[building]--> historic building",
         "Located --[169]--> East Flagler",
         "Westhausen, --[hildburghausen:]--> Westhausen municipality",
         "Chunkz: --[amin]--> Mohamed, better",
@@ -251,6 +249,8 @@
         "Connie --[smith]--> Now: Connie",
         "The --[album]--> was",
         "Burkina --[faso]--> the 2015",
-        "Ramdane --[djamel:]--> Ramdane Djamel"
+        "Ramdane --[djamel:]--> Ramdane Djamel",
+        "Orc --[stain:]--> Orc Stain",
+        "The --[first]--> seven issues"
     ]
 }
