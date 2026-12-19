@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Doug",
-        "Robert Douglas",
         "American",
         "professional baseball",
         "Played",
@@ -99,10 +97,11 @@
         "Opened",
         "and was",
         "Central",
-        "Torah: The"
+        "Torah: The",
+        "Leburnick:",
+        "hamlet near"
     ],
     "edges": [
-        "Canterbury --[cathedral:]--> Canterbury Cathedral",
         "Southbury --[railway]--> station: Southbury",
         "True: --[frederick]--> William True",
         "Saia, --[estonia:]--> Saia village",
@@ -251,6 +250,7 @@
         "The --[first]--> seven issues",
         "Balder --[(roller]--> coaster): Balder",
         "Opened --[2003]--> and was",
-        "Central --[talmud]--> Torah: The"
+        "Central --[talmud]--> Torah: The",
+        "Leburnick: --[leburnick]--> hamlet near"
     ]
 }
