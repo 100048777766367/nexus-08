@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "American",
-        "professional baseball",
         "Played",
         "League Baseball",
         "Jean-jacques",
@@ -99,10 +97,11 @@
         "Central",
         "Torah: The",
         "Leburnick:",
-        "hamlet near"
+        "hamlet near",
+        "Inowrocław",
+        "station: Inowrocław"
     ],
     "edges": [
-        "Southbury --[railway]--> station: Southbury",
         "True: --[frederick]--> William True",
         "Saia, --[estonia:]--> Saia village",
         "Diocese --[kottar:]--> The Roman",
@@ -251,6 +250,7 @@
         "Balder --[(roller]--> coaster): Balder",
         "Opened --[2003]--> and was",
         "Central --[talmud]--> Torah: The",
-        "Leburnick: --[leburnick]--> hamlet near"
+        "Leburnick: --[leburnick]--> hamlet near",
+        "Inowrocław --[railway]--> station: Inowrocław"
     ]
 }
