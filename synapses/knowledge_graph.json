@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Played",
-        "League Baseball",
         "Jean-jacques",
         "Jean-Jacques Lafon",
         "Remains",
@@ -99,10 +97,11 @@
         "Leburnick:",
         "hamlet near",
         "Inowrocław",
-        "station: Inowrocław"
+        "station: Inowrocław",
+        "Akash",
+        "Akash Bhairav"
     ],
     "edges": [
-        "True: --[frederick]--> William True",
         "Saia, --[estonia:]--> Saia village",
         "Diocese --[kottar:]--> The Roman",
         "Hmas --[gympie:]--> HMAS Gympie",
@@ -251,6 +250,7 @@
         "Opened --[2003]--> and was",
         "Central --[talmud]--> Torah: The",
         "Leburnick: --[leburnick]--> hamlet near",
-        "Inowrocław --[railway]--> station: Inowrocław"
+        "Inowrocław --[railway]--> station: Inowrocław",
+        "Akash --[bhairav:]--> Akash Bhairav"
     ]
 }
