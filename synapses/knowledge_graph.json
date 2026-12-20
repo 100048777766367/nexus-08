@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Jean-jacques",
-        "Jean-Jacques Lafon",
         "Remains",
         "for his",
         "Gucci",
@@ -99,10 +97,11 @@
         "Inowrocław",
         "station: Inowrocław",
         "Akash",
-        "Akash Bhairav"
+        "Akash Bhairav",
+        "Lewis",
+        "Lewis Archer"
     ],
     "edges": [
-        "Saia, --[estonia:]--> Saia village",
         "Diocese --[kottar:]--> The Roman",
         "Hmas --[gympie:]--> HMAS Gympie",
         "Lawrence: --[wendy]--> Barrien Lawrence",
@@ -251,6 +250,7 @@
         "Central --[talmud]--> Torah: The",
         "Leburnick: --[leburnick]--> hamlet near",
         "Inowrocław --[railway]--> station: Inowrocław",
-        "Akash --[bhairav:]--> Akash Bhairav"
+        "Akash --[bhairav:]--> Akash Bhairav",
+        "Lewis --[archer:]--> Lewis Archer"
     ]
 }
