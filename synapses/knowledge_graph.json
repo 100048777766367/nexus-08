@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Remains",
-        "for his",
         "Gucci",
         "Radric Delantic",
         "Yantar",
@@ -99,10 +97,11 @@
         "Akash",
         "Akash Bhairav",
         "Lewis",
-        "Lewis Archer"
+        "Lewis Archer",
+        "Schilderina",
+        "Schilderina achatidea,"
     ],
     "edges": [
-        "Diocese --[kottar:]--> The Roman",
         "Hmas --[gympie:]--> HMAS Gympie",
         "Lawrence: --[wendy]--> Barrien Lawrence",
         "Michael --[smith]--> (basketball, born",
@@ -251,6 +250,7 @@
         "Leburnick: --[leburnick]--> hamlet near",
         "Inowrocław --[railway]--> station: Inowrocław",
         "Akash --[bhairav:]--> Akash Bhairav",
-        "Lewis --[archer:]--> Lewis Archer"
+        "Lewis --[archer:]--> Lewis Archer",
+        "Schilderina --[achatidea:]--> Schilderina achatidea,"
     ]
 }
