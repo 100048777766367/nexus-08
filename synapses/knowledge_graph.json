@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Gucci",
-        "Radric Delantic",
-        "Yantar",
-        "Yantar Shipyard",
         "Montmerrei:",
         "commune the",
         "Veiled",
@@ -99,11 +95,13 @@
         "Lewis",
         "Lewis Archer",
         "Schilderina",
-        "Schilderina achatidea,"
+        "Schilderina achatidea,",
+        "Home",
+        "Home (Kano",
+        "Was",
+        "June 2005"
     ],
     "edges": [
-        "Hmas --[gympie:]--> HMAS Gympie",
-        "Lawrence: --[wendy]--> Barrien Lawrence",
         "Michael --[smith]--> (basketball, born",
         "During --[his]--> college years,",
         "Midnight --[train]--> (album): Midnight",
@@ -251,6 +249,8 @@
         "Inowrocław --[railway]--> station: Inowrocław",
         "Akash --[bhairav:]--> Akash Bhairav",
         "Lewis --[archer:]--> Lewis Archer",
-        "Schilderina --[achatidea:]--> Schilderina achatidea,"
+        "Schilderina --[achatidea:]--> Schilderina achatidea,",
+        "Home --[sweet]--> Home (Kano",
+        "Was --[released]--> June 2005"
     ]
 }
