@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Montmerrei:",
-        "commune the",
         "Veiled",
         "Veiled the",
         "Tayaramma",
@@ -99,10 +97,11 @@
         "Home",
         "Home (Kano",
         "Was",
-        "June 2005"
+        "June 2005",
+        "Isopogon",
+        "Isopogon scabriusculus"
     ],
     "edges": [
-        "Michael --[smith]--> (basketball, born",
         "During --[his]--> college years,",
         "Midnight --[train]--> (album): Midnight",
         "Was --[released]--> Universal Music",
@@ -251,6 +250,7 @@
         "Lewis --[archer:]--> Lewis Archer",
         "Schilderina --[achatidea:]--> Schilderina achatidea,",
         "Home --[sweet]--> Home (Kano",
-        "Was --[released]--> June 2005"
+        "Was --[released]--> June 2005",
+        "Isopogon --[scabriusculus:]--> Isopogon scabriusculus"
     ]
 }
