@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Tayaramma Bangarayya",
-        "The",
-        "sta",
         "Protactinium(v)",
         "Protactinium(V) oxide",
         "When",
@@ -99,11 +96,12 @@
         "Isopogon scabriusculus",
         "That's",
         "Jack!: That's",
-        "October"
+        "October",
+        "George",
+        "(Labour politician):",
+        "contested Roxburgh"
     ],
     "edges": [
-        "Was --[released]--> Universal Music",
-        "Chavantes: --[chavantes]--> municipality the",
         "The --[population]--> 12,418 area",
         "Loiret's --[5th]--> constituency: The",
         "Like --[the]--> other 576",
@@ -251,6 +249,8 @@
         "Was --[released]--> June 2005",
         "Isopogon --[scabriusculus:]--> Isopogon scabriusculus",
         "That's --[fact]--> Jack!: That's",
-        "Was --[released]--> October"
+        "Was --[released]--> October",
+        "George --[dallas]--> (Labour politician):",
+        "George --[dallas]--> contested Roxburgh"
     ]
 }
