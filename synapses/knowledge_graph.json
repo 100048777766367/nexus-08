@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Veiled",
-        "Veiled the",
-        "Tayaramma",
         "Tayaramma Bangarayya",
         "The",
         "sta",
@@ -99,11 +96,12 @@
         "Was",
         "June 2005",
         "Isopogon",
-        "Isopogon scabriusculus"
+        "Isopogon scabriusculus",
+        "That's",
+        "Jack!: That's",
+        "October"
     ],
     "edges": [
-        "During --[his]--> college years,",
-        "Midnight --[train]--> (album): Midnight",
         "Was --[released]--> Universal Music",
         "Chavantes: --[chavantes]--> municipality the",
         "The --[population]--> 12,418 area",
@@ -251,6 +249,8 @@
         "Schilderina --[achatidea:]--> Schilderina achatidea,",
         "Home --[sweet]--> Home (Kano",
         "Was --[released]--> June 2005",
-        "Isopogon --[scabriusculus:]--> Isopogon scabriusculus"
+        "Isopogon --[scabriusculus:]--> Isopogon scabriusculus",
+        "That's --[fact]--> Jack!: That's",
+        "Was --[released]--> October"
     ]
 }
