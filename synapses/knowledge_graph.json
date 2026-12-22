@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Protactinium(v)",
-        "Protactinium(V) oxide",
         "When",
         "with hydrogen,",
         "Marysol",
@@ -99,10 +97,11 @@
         "October",
         "George",
         "(Labour politician):",
-        "contested Roxburgh"
+        "contested Roxburgh",
+        "Uss",
+        "USS Metivier"
     ],
     "edges": [
-        "The --[population]--> 12,418 area",
         "Loiret's --[5th]--> constituency: The",
         "Like --[the]--> other 576",
         "Pristigasteridae: --[pristigasteridae]--> family ray-finned",
@@ -251,6 +250,7 @@
         "That's --[fact]--> Jack!: That's",
         "Was --[released]--> October",
         "George --[dallas]--> (Labour politician):",
-        "George --[dallas]--> contested Roxburgh"
+        "George --[dallas]--> contested Roxburgh",
+        "Uss --[metivier:]--> USS Metivier"
     ]
 }
