@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Marysol",
-        "Marysol Castro",
-        "She",
-        "address announcer",
         "Roger",
         "Roger Bellon",
         "Henry",
@@ -99,11 +95,13 @@
         "Uss",
         "USS Metivier",
         "Brad",
-        "Brad Craddock"
+        "Brad Craddock",
+        "Starsand",
+        "Starsand Island",
+        "Being",
+        "for"
     ],
     "edges": [
-        "Like --[the]--> other 576",
-        "Pristigasteridae: --[pristigasteridae]--> family ray-finned",
         "Shafiul --[azam:]--> Shafiul Azam",
         "Yelena --[belova]--> (Marvel Cinematic",
         "Athbi --[fahad]--> Al-Ahmad Al-Sabah:",
@@ -251,6 +249,8 @@
         "George --[dallas]--> (Labour politician):",
         "George --[dallas]--> contested Roxburgh",
         "Uss --[metivier:]--> USS Metivier",
-        "Brad --[craddock:]--> Brad Craddock"
+        "Brad --[craddock:]--> Brad Craddock",
+        "Starsand --[island:]--> Starsand Island",
+        "Being --[developed]--> for"
     ]
 }
