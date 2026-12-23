@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "When",
-        "with hydrogen,",
         "Marysol",
         "Marysol Castro",
         "She",
@@ -99,10 +97,11 @@
         "(Labour politician):",
         "contested Roxburgh",
         "Uss",
-        "USS Metivier"
+        "USS Metivier",
+        "Brad",
+        "Brad Craddock"
     ],
     "edges": [
-        "Loiret's --[5th]--> constituency: The",
         "Like --[the]--> other 576",
         "Pristigasteridae: --[pristigasteridae]--> family ray-finned",
         "Shafiul --[azam:]--> Shafiul Azam",
@@ -251,6 +250,7 @@
         "Was --[released]--> October",
         "George --[dallas]--> (Labour politician):",
         "George --[dallas]--> contested Roxburgh",
-        "Uss --[metivier:]--> USS Metivier"
+        "Uss --[metivier:]--> USS Metivier",
+        "Brad --[craddock:]--> Brad Craddock"
     ]
 }
