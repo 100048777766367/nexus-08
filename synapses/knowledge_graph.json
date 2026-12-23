@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Roger",
-        "Roger Bellon",
-        "Henry",
-        "Henry John",
         "Holy",
         "Episcopal Academy:",
         "Marinus",
@@ -99,11 +95,13 @@
         "Starsand",
         "Starsand Island",
         "Being",
-        "for"
+        "for",
+        "Kallyanpur",
+        "neighbourhood Dhaka,",
+        "Part",
+        "Dhaka North"
     ],
     "edges": [
-        "Shafiul --[azam:]--> Shafiul Azam",
-        "Yelena --[belova]--> (Marvel Cinematic",
         "Athbi --[fahad]--> Al-Ahmad Al-Sabah:",
         "Doug --[howard]--> (musician): Doug",
         "Best --[known]--> for his",
@@ -251,6 +249,8 @@
         "Uss --[metivier:]--> USS Metivier",
         "Brad --[craddock:]--> Brad Craddock",
         "Starsand --[island:]--> Starsand Island",
-        "Being --[developed]--> for"
+        "Being --[developed]--> for",
+        "Kallyanpur --[kalyanpur]--> neighbourhood Dhaka,",
+        "Part --[the]--> Dhaka North"
     ]
 }
