@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "211",
-        "The SNCAC",
         "was large",
         "Interview",
         "Interview Music",
@@ -99,10 +97,11 @@
         "Baulne-en-brie:",
         "former commune",
         "January",
-        "was merged"
+        "was merged",
+        "Josephine",
+        "Trevorrow: Almarhumah"
     ],
     "edges": [
-        "Ludwig --[reh:]--> Ludwig Heinrich",
         "The --[missing]--> Man: The",
         "The --[was]--> released December",
         "Eugenia --[gil]--> Soriano: María",
@@ -251,6 +250,7 @@
         "Part --[the]--> Dhaka North",
         "The --[man]--> the White",
         "Baulne-en-brie: --[baulne-en-brie]--> former commune",
-        "January --[2016,]--> was merged"
+        "January --[2016,]--> was merged",
+        "Josephine --[ruby]--> Trevorrow: Almarhumah"
     ]
 }
