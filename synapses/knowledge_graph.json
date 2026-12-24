@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Holy",
-        "Episcopal Academy:",
         "Marinus",
         "der Goes",
         "December",
@@ -99,10 +97,11 @@
         "Kallyanpur",
         "neighbourhood Dhaka,",
         "Part",
-        "Dhaka North"
+        "Dhaka North",
+        "The",
+        "the White"
     ],
     "edges": [
-        "Athbi --[fahad]--> Al-Ahmad Al-Sabah:",
         "Doug --[howard]--> (musician): Doug",
         "Best --[known]--> for his",
         "Ludwig --[reh:]--> Ludwig Heinrich",
@@ -251,6 +250,7 @@
         "Starsand --[island:]--> Starsand Island",
         "Being --[developed]--> for",
         "Kallyanpur --[kalyanpur]--> neighbourhood Dhaka,",
-        "Part --[the]--> Dhaka North"
+        "Part --[the]--> Dhaka North",
+        "The --[man]--> the White"
     ]
 }
