@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Marinus",
-        "der Goes",
-        "December",
-        "Orthodox liturgics):",
         "211",
         "The SNCAC",
         "was large",
@@ -99,11 +95,13 @@
         "Part",
         "Dhaka North",
         "The",
-        "the White"
+        "the White",
+        "Baulne-en-brie:",
+        "former commune",
+        "January",
+        "was merged"
     ],
     "edges": [
-        "Doug --[howard]--> (musician): Doug",
-        "Best --[known]--> for his",
         "Ludwig --[reh:]--> Ludwig Heinrich",
         "The --[missing]--> Man: The",
         "The --[was]--> released December",
@@ -251,6 +249,8 @@
         "Being --[developed]--> for",
         "Kallyanpur --[kalyanpur]--> neighbourhood Dhaka,",
         "Part --[the]--> Dhaka North",
-        "The --[man]--> the White"
+        "The --[man]--> the White",
+        "Baulne-en-brie: --[baulne-en-brie]--> former commune",
+        "January --[2016,]--> was merged"
     ]
 }
