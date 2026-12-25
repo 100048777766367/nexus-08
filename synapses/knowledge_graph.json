@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "was large",
-        "Interview",
-        "Interview Music",
-        "About",
         "About the",
         "was released",
         "Sri",
@@ -99,11 +95,13 @@
         "January",
         "was merged",
         "Josephine",
-        "Trevorrow: Almarhumah"
+        "Trevorrow: Almarhumah",
+        "Lionize:",
+        "American rock",
+        "Their",
+        "has been"
     ],
     "edges": [
-        "The --[missing]--> Man: The",
-        "The --[was]--> released December",
         "Eugenia --[gil]--> Soriano: María",
         "Born --[mérida,]--> she officia",
         "Penny --[black:]--> The Penny",
@@ -251,6 +249,8 @@
         "The --[man]--> the White",
         "Baulne-en-brie: --[baulne-en-brie]--> former commune",
         "January --[2016,]--> was merged",
-        "Josephine --[ruby]--> Trevorrow: Almarhumah"
+        "Josephine --[ruby]--> Trevorrow: Almarhumah",
+        "Lionize: --[lionize]--> American rock",
+        "Their --[sound]--> has been"
     ]
 }
