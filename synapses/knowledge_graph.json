@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "About the",
-        "was released",
         "Sri",
         "Yuddham: Sri",
         "Raju",
@@ -99,10 +97,11 @@
         "Lionize:",
         "American rock",
         "Their",
-        "has been"
+        "has been",
+        "Jesper",
+        "Jesper Fredberg"
     ],
     "edges": [
-        "Eugenia --[gil]--> Soriano: María",
         "Born --[mérida,]--> she officia",
         "Penny --[black:]--> The Penny",
         "Was --[first]--> issued the",
@@ -251,6 +250,7 @@
         "January --[2016,]--> was merged",
         "Josephine --[ruby]--> Trevorrow: Almarhumah",
         "Lionize: --[lionize]--> American rock",
-        "Their --[sound]--> has been"
+        "Their --[sound]--> has been",
+        "Jesper --[fredberg:]--> Jesper Fredberg"
     ]
 }
