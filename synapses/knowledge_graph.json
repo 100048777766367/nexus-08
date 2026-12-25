@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sri",
-        "Yuddham: Sri",
         "Raju",
         "directed",
         "Anarchists",
@@ -99,10 +97,11 @@
         "Their",
         "has been",
         "Jesper",
-        "Jesper Fredberg"
+        "Jesper Fredberg",
+        "Fucosidosis:",
+        "rare lysosomal"
     ],
     "edges": [
-        "Born --[mérida,]--> she officia",
         "Penny --[black:]--> The Penny",
         "Was --[first]--> issued the",
         "Pascal --[mérigeau:]--> Pascal Mérigeau",
@@ -251,6 +250,7 @@
         "Josephine --[ruby]--> Trevorrow: Almarhumah",
         "Lionize: --[lionize]--> American rock",
         "Their --[sound]--> has been",
-        "Jesper --[fredberg:]--> Jesper Fredberg"
+        "Jesper --[fredberg:]--> Jesper Fredberg",
+        "Fucosidosis: --[fucosidosis]--> rare lysosomal"
     ]
 }
