@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Raju",
-        "directed",
         "Anarchists",
         "1868–1903: Anarchists",
         "Marino,",
@@ -99,10 +97,11 @@
         "Jesper",
         "Jesper Fredberg",
         "Fucosidosis:",
-        "rare lysosomal"
+        "rare lysosomal",
+        "2003",
+        "Tigers football"
     ],
     "edges": [
-        "Penny --[black:]--> The Penny",
         "Was --[first]--> issued the",
         "Pascal --[mérigeau:]--> Pascal Mérigeau",
         "Hamid --[ashraf:]--> Hamid Ashraf",
@@ -251,6 +250,7 @@
         "Lionize: --[lionize]--> American rock",
         "Their --[sound]--> has been",
         "Jesper --[fredberg:]--> Jesper Fredberg",
-        "Fucosidosis: --[fucosidosis]--> rare lysosomal"
+        "Fucosidosis: --[fucosidosis]--> rare lysosomal",
+        "2003 --[clemson]--> Tigers football"
     ]
 }
