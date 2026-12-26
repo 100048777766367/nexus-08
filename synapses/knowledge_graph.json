@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Anarchists",
-        "1868–1903: Anarchists",
         "Marino,",
         "Marino settlement",
         "Marino 3,533",
@@ -99,10 +97,11 @@
         "Fucosidosis:",
         "rare lysosomal",
         "2003",
-        "Tigers football"
+        "Tigers football",
+        "Galicia–north",
+        "Euroregion: The"
     ],
     "edges": [
-        "Was --[first]--> issued the",
         "Pascal --[mérigeau:]--> Pascal Mérigeau",
         "Hamid --[ashraf:]--> Hamid Ashraf",
         "Boone --[high]--> School: William",
@@ -251,6 +250,7 @@
         "Their --[sound]--> has been",
         "Jesper --[fredberg:]--> Jesper Fredberg",
         "Fucosidosis: --[fucosidosis]--> rare lysosomal",
-        "2003 --[clemson]--> Tigers football"
+        "2003 --[clemson]--> Tigers football",
+        "Galicia–north --[portugal]--> Euroregion: The"
     ]
 }
