@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Var's",
-        "constituency: The",
         "Like",
         "other 576",
         "Two",
@@ -99,10 +97,11 @@
         "Edgardo",
         "Edgardo Madinabeytia",
         "Trần",
-        "Đỗ: Trần"
+        "Đỗ: Trần",
+        "Black",
+        "Table: The"
     ],
     "edges": [
-        "Built --[1952,]--> the school",
         "Jurong --[island:]--> Jurong Island",
         "Was --[formed]--> through the",
         "Church --[mary]--> the Purification,",
@@ -251,6 +250,7 @@
         "Galicia–north --[portugal]--> Euroregion: The",
         "The --[bellflower]--> Bunnies season",
         "Edgardo --[madinabeytia:]--> Edgardo Madinabeytia",
-        "Trần --[văn]--> Đỗ: Trần"
+        "Trần --[văn]--> Đỗ: Trần",
+        "Black --[lunch]--> Table: The"
     ]
 }
