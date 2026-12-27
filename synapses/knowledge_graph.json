@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Dendrobium",
-        "Dendrobium fleckeri,",
         "Var's",
         "constituency: The",
         "Like",
@@ -99,10 +97,11 @@
         "Orthodox liturgics):",
         "Bunnies season",
         "Edgardo",
-        "Edgardo Madinabeytia"
+        "Edgardo Madinabeytia",
+        "Trần",
+        "Đỗ: Trần"
     ],
     "edges": [
-        "Boone --[high]--> School: William",
         "Built --[1952,]--> the school",
         "Jurong --[island:]--> Jurong Island",
         "Was --[formed]--> through the",
@@ -251,6 +250,7 @@
         "2003 --[clemson]--> Tigers football",
         "Galicia–north --[portugal]--> Euroregion: The",
         "The --[bellflower]--> Bunnies season",
-        "Edgardo --[madinabeytia:]--> Edgardo Madinabeytia"
+        "Edgardo --[madinabeytia:]--> Edgardo Madinabeytia",
+        "Trần --[văn]--> Đỗ: Trần"
     ]
 }
