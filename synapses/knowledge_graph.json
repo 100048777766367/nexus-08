@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Like",
-        "other 576",
         "Two",
         "Make Forest:",
         "finding trov",
@@ -99,10 +97,11 @@
         "Trần",
         "Đỗ: Trần",
         "Black",
-        "Table: The"
+        "Table: The",
+        "Gresley",
+        "station: Gresley"
     ],
     "edges": [
-        "Jurong --[island:]--> Jurong Island",
         "Was --[formed]--> through the",
         "Church --[mary]--> the Purification,",
         "Jeremy --[ashkenas:]--> Jeremy Ashkenas",
@@ -251,6 +250,7 @@
         "The --[bellflower]--> Bunnies season",
         "Edgardo --[madinabeytia:]--> Edgardo Madinabeytia",
         "Trần --[văn]--> Đỗ: Trần",
-        "Black --[lunch]--> Table: The"
+        "Black --[lunch]--> Table: The",
+        "Gresley --[railway]--> station: Gresley"
     ]
 }
