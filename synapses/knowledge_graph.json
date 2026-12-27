@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Givat",
-        "Givat Oranim",
         "Dendrobium",
         "Dendrobium fleckeri,",
         "Var's",
@@ -99,10 +97,11 @@
         "Euroregion: The",
         "December",
         "Orthodox liturgics):",
-        "Bunnies season"
+        "Bunnies season",
+        "Edgardo",
+        "Edgardo Madinabeytia"
     ],
     "edges": [
-        "Hamid --[ashraf:]--> Hamid Ashraf",
         "Boone --[high]--> School: William",
         "Built --[1952,]--> the school",
         "Jurong --[island:]--> Jurong Island",
@@ -251,6 +250,7 @@
         "Fucosidosis: --[fucosidosis]--> rare lysosomal",
         "2003 --[clemson]--> Tigers football",
         "Galicia–north --[portugal]--> Euroregion: The",
-        "The --[bellflower]--> Bunnies season"
+        "The --[bellflower]--> Bunnies season",
+        "Edgardo --[madinabeytia:]--> Edgardo Madinabeytia"
     ]
 }
