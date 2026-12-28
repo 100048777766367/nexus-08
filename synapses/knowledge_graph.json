@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Two",
-        "Make Forest:",
         "finding trov",
         "Sms",
         "(1887): SMS",
@@ -99,10 +97,11 @@
         "Black",
         "Table: The",
         "Gresley",
-        "station: Gresley"
+        "station: Gresley",
+        "Greenville",
+        "Airport (Pennsylvania):"
     ],
     "edges": [
-        "Was --[formed]--> through the",
         "Church --[mary]--> the Purification,",
         "Jeremy --[ashkenas:]--> Jeremy Ashkenas",
         "Human --[metapneumovirus:]--> Human metapneumovirus",
@@ -251,6 +250,7 @@
         "Edgardo --[madinabeytia:]--> Edgardo Madinabeytia",
         "Trần --[văn]--> Đỗ: Trần",
         "Black --[lunch]--> Table: The",
-        "Gresley --[railway]--> station: Gresley"
+        "Gresley --[railway]--> station: Gresley",
+        "Greenville --[municipal]--> Airport (Pennsylvania):"
     ]
 }
