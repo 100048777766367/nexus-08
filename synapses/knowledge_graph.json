@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "finding trov",
-        "Sms",
         "(1887): SMS",
         "Youn's",
         "Youn's Stay",
@@ -99,10 +97,11 @@
         "Gresley",
         "station: Gresley",
         "Greenville",
-        "Airport (Pennsylvania):"
+        "Airport (Pennsylvania):",
+        "Cyclophorus",
+        "Cyclophorus fulguratus"
     ],
     "edges": [
-        "Church --[mary]--> the Purification,",
         "Jeremy --[ashkenas:]--> Jeremy Ashkenas",
         "Human --[metapneumovirus:]--> Human metapneumovirus",
         "Trellis --[netting:]--> Trellis netting",
@@ -251,6 +250,7 @@
         "Trần --[văn]--> Đỗ: Trần",
         "Black --[lunch]--> Table: The",
         "Gresley --[railway]--> station: Gresley",
-        "Greenville --[municipal]--> Airport (Pennsylvania):"
+        "Greenville --[municipal]--> Airport (Pennsylvania):",
+        "Cyclophorus --[fulguratus:]--> Cyclophorus fulguratus"
     ]
 }
