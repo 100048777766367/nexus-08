@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Peter Birmann",
-        "After",
         "much the",
         "Boots",
         "Hearts Music",
@@ -99,10 +97,11 @@
         "Hubert",
         "Hubert Charles",
         "Bryan",
-        "Bryan Eduard"
+        "Bryan Eduard",
+        "Goldhagen:",
+        "Milton Goldhagen"
     ],
     "edges": [
-        "Trellis --[netting:]--> Trellis netting",
         "Landolphia --[owariensis:]--> Landolphia owariensis",
         "Latex --[can]--> extracted",
         "Ras --[nas:]--> Ras Nas,",
@@ -251,6 +250,7 @@
         "Greenville --[municipal]--> Airport (Pennsylvania):",
         "Cyclophorus --[fulguratus:]--> Cyclophorus fulguratus",
         "Hubert --[sumlin:]--> Hubert Charles",
-        "Bryan --[roy:]--> Bryan Eduard"
+        "Bryan --[roy:]--> Bryan Eduard",
+        "Goldhagen: --[samuel]--> Milton Goldhagen"
     ]
 }
