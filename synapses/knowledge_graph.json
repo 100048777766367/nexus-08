@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Youn's Stay",
-        "Peter",
         "Peter Birmann",
         "After",
         "much the",
@@ -99,10 +97,11 @@
         "Cyclophorus",
         "Cyclophorus fulguratus",
         "Hubert",
-        "Hubert Charles"
+        "Hubert Charles",
+        "Bryan",
+        "Bryan Eduard"
     ],
     "edges": [
-        "Human --[metapneumovirus:]--> Human metapneumovirus",
         "Trellis --[netting:]--> Trellis netting",
         "Landolphia --[owariensis:]--> Landolphia owariensis",
         "Latex --[can]--> extracted",
@@ -251,6 +250,7 @@
         "Gresley --[railway]--> station: Gresley",
         "Greenville --[municipal]--> Airport (Pennsylvania):",
         "Cyclophorus --[fulguratus:]--> Cyclophorus fulguratus",
-        "Hubert --[sumlin:]--> Hubert Charles"
+        "Hubert --[sumlin:]--> Hubert Charles",
+        "Bryan --[roy:]--> Bryan Eduard"
     ]
 }
