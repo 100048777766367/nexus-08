@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "Hearts Music",
         "Jon",
         "Jon Walmsley",
         "Helena",
@@ -99,10 +98,10 @@
         "Goldhagen:",
         "Milton Goldhagen",
         "Love",
-        "Love Again!"
+        "Love Again!",
+        "Corporation: The"
     ],
     "edges": [
-        "Latex --[can]--> extracted",
         "Ras --[nas:]--> Ras Nas,",
         "Rock --[the]--> Rock: \"Rock",
         "Stanislaw --[zalewski:]--> Stanislaw Zalewski",
@@ -251,6 +250,7 @@
         "Hubert --[sumlin:]--> Hubert Charles",
         "Bryan --[roy:]--> Bryan Eduard",
         "Goldhagen: --[samuel]--> Milton Goldhagen",
-        "Love --[again!:]--> Love Again!"
+        "Love --[again!:]--> Love Again!",
+        "The --[library]--> Corporation: The"
     ]
 }
