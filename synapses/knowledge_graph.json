@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "much the",
-        "Boots",
         "Hearts Music",
         "Jon",
         "Jon Walmsley",
@@ -99,10 +97,11 @@
         "Bryan",
         "Bryan Eduard",
         "Goldhagen:",
-        "Milton Goldhagen"
+        "Milton Goldhagen",
+        "Love",
+        "Love Again!"
     ],
     "edges": [
-        "Landolphia --[owariensis:]--> Landolphia owariensis",
         "Latex --[can]--> extracted",
         "Ras --[nas:]--> Ras Nas,",
         "Rock --[the]--> Rock: \"Rock",
@@ -251,6 +250,7 @@
         "Cyclophorus --[fulguratus:]--> Cyclophorus fulguratus",
         "Hubert --[sumlin:]--> Hubert Charles",
         "Bryan --[roy:]--> Bryan Eduard",
-        "Goldhagen: --[samuel]--> Milton Goldhagen"
+        "Goldhagen: --[samuel]--> Milton Goldhagen",
+        "Love --[again!:]--> Love Again!"
     ]
 }
