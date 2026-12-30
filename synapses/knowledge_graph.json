@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Jon",
-        "Jon Walmsley",
-        "Helena",
-        "Helena Markson",
         "(novel): the",
         "follows English",
         "Connie",
@@ -99,11 +95,13 @@
         "Milton Goldhagen",
         "Love",
         "Love Again!",
-        "Corporation: The"
+        "Corporation: The",
+        "Štúrovo–čata–levice",
+        "Štúrovo–Čata–Levice railway",
+        "Runs",
+        "North South"
     ],
     "edges": [
-        "Ras --[nas:]--> Ras Nas,",
-        "Rock --[the]--> Rock: \"Rock",
         "Stanislaw --[zalewski:]--> Stanislaw Zalewski",
         "Competed --[the]--> mixed metres",
         "Timothy --[peach:]--> Timothy Peach",
@@ -251,6 +249,8 @@
         "Bryan --[roy:]--> Bryan Eduard",
         "Goldhagen: --[samuel]--> Milton Goldhagen",
         "Love --[again!:]--> Love Again!",
-        "The --[library]--> Corporation: The"
+        "The --[library]--> Corporation: The",
+        "Štúrovo–čata–levice --[railway:]--> Štúrovo–Čata–Levice railway",
+        "Runs --[from]--> North South"
     ]
 }
