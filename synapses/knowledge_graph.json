@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "(novel): the",
-        "follows English",
         "Connie",
         "Now: Connie",
         "was",
@@ -99,10 +97,11 @@
         "Štúrovo–čata–levice",
         "Štúrovo–Čata–Levice railway",
         "Runs",
-        "North South"
+        "North South",
+        "Côte",
+        "(escarpment): The"
     ],
     "edges": [
-        "Stanislaw --[zalewski:]--> Stanislaw Zalewski",
         "Competed --[the]--> mixed metres",
         "Timothy --[peach:]--> Timothy Peach",
         "Appeared --[more]--> than seventy",
@@ -251,6 +250,7 @@
         "Love --[again!:]--> Love Again!",
         "The --[library]--> Corporation: The",
         "Štúrovo–čata–levice --[railway:]--> Štúrovo–Čata–Levice railway",
-        "Runs --[from]--> North South"
+        "Runs --[from]--> North South",
+        "Côte --[d'or]--> (escarpment): The"
     ]
 }
