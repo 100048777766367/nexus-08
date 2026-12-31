@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Connie",
-        "Now: Connie",
-        "was",
-        "Burkina",
         "the 2015",
         "Ramdane",
         "Ramdane Djamel",
@@ -99,11 +95,13 @@
         "Runs",
         "North South",
         "Côte",
-        "(escarpment): The"
+        "(escarpment): The",
+        "Puerto",
+        "Highway 32:",
+        "This",
+        "goes from"
     ],
     "edges": [
-        "Competed --[the]--> mixed metres",
-        "Timothy --[peach:]--> Timothy Peach",
         "Appeared --[more]--> than seventy",
         "Fellows --[riverside]--> Gardens: Fellows",
         "The --[gardens]--> are locat",
@@ -251,6 +249,8 @@
         "The --[library]--> Corporation: The",
         "Štúrovo–čata–levice --[railway:]--> Štúrovo–Čata–Levice railway",
         "Runs --[from]--> North South",
-        "Côte --[d'or]--> (escarpment): The"
+        "Côte --[d'or]--> (escarpment): The",
+        "Puerto --[rico]--> Highway 32:",
+        "This --[road]--> goes from"
     ]
 }
