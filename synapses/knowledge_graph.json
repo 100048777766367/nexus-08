@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "the 2015",
-        "Ramdane",
-        "Ramdane Djamel",
-        "Orc",
         "Orc Stain",
         "seven issues",
         "Balder",
@@ -99,11 +95,13 @@
         "Puerto",
         "Highway 32:",
         "This",
-        "goes from"
+        "goes from",
+        "Howard:",
+        "Burgess Howard",
+        "Representative",
+        "Oklahoma"
     ],
     "edges": [
-        "Appeared --[more]--> than seventy",
-        "Fellows --[riverside]--> Gardens: Fellows",
         "The --[gardens]--> are locat",
         "Umbilical --[artery:]--> The umbilical",
         "The --[fetus,]--> extends into",
@@ -251,6 +249,8 @@
         "Runs --[from]--> North South",
         "Côte --[d'or]--> (escarpment): The",
         "Puerto --[rico]--> Highway 32:",
-        "This --[road]--> goes from"
+        "This --[road]--> goes from",
+        "Howard: --[everette]--> Burgess Howard",
+        "Representative --[from]--> Oklahoma"
     ]
 }
