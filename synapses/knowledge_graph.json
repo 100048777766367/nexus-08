@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Orc Stain",
-        "seven issues",
         "Balder",
         "coaster): Balder",
         "Opened",
@@ -99,10 +97,11 @@
         "Howard:",
         "Burgess Howard",
         "Representative",
-        "Oklahoma"
+        "Oklahoma",
+        "Moritz",
+        "Moritz Krämer"
     ],
     "edges": [
-        "The --[gardens]--> are locat",
         "Umbilical --[artery:]--> The umbilical",
         "The --[fetus,]--> extends into",
         "Resistiré --[(argentine]--> series): Resistiré",
@@ -251,6 +250,7 @@
         "Puerto --[rico]--> Highway 32:",
         "This --[road]--> goes from",
         "Howard: --[everette]--> Burgess Howard",
-        "Representative --[from]--> Oklahoma"
+        "Representative --[from]--> Oklahoma",
+        "Moritz --[krämer:]--> Moritz Krämer"
     ]
 }
