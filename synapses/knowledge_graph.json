@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Balder",
-        "coaster): Balder",
-        "Opened",
-        "and was",
         "Central",
         "Torah: The",
         "Leburnick:",
@@ -99,11 +95,13 @@
         "Representative",
         "Oklahoma",
         "Moritz",
-        "Moritz Krämer"
+        "Moritz Krämer",
+        "Bost",
+        "Bost University",
+        "Private",
+        "higher educ"
     ],
     "edges": [
-        "Umbilical --[artery:]--> The umbilical",
-        "The --[fetus,]--> extends into",
         "Resistiré --[(argentine]--> series): Resistiré",
         "This --[serial]--> features gorgeous",
         "Dr1 --[(star):]--> DR1 solitary",
@@ -251,6 +249,8 @@
         "This --[road]--> goes from",
         "Howard: --[everette]--> Burgess Howard",
         "Representative --[from]--> Oklahoma",
-        "Moritz --[krämer:]--> Moritz Krämer"
+        "Moritz --[krämer:]--> Moritz Krämer",
+        "Bost --[university:]--> Bost University",
+        "Private --[institution]--> higher educ"
     ]
 }
