@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Central",
-        "Torah: The",
         "Leburnick:",
         "hamlet near",
         "Inowrocław",
@@ -99,10 +97,11 @@
         "Bost",
         "Bost University",
         "Private",
-        "higher educ"
+        "higher educ",
+        "Gheorghe",
+        "Gheorghe Moroșanu"
     ],
     "edges": [
-        "Resistiré --[(argentine]--> series): Resistiré",
         "This --[serial]--> features gorgeous",
         "Dr1 --[(star):]--> DR1 solitary",
         "Uss --[pelican]--> (AM-27): USS",
@@ -251,6 +250,7 @@
         "Representative --[from]--> Oklahoma",
         "Moritz --[krämer:]--> Moritz Krämer",
         "Bost --[university:]--> Bost University",
-        "Private --[institution]--> higher educ"
+        "Private --[institution]--> higher educ",
+        "Gheorghe --[moroșanu:]--> Gheorghe Moroșanu"
     ]
 }
